@@ -1,0 +1,2 @@
+# empati
+empati kurmak lazım 
